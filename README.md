@@ -52,7 +52,7 @@ interface IERC721Composition /* is IERC721, IERC721BurnRecord, IERC165 */ {
 
 ## Rules in brief
 
-The normative text will be the Specification of the ERC. These are the rules published in the discussion thread, numbered as there: rules 10 to 12 come from its third post, rule 13 from a later reply, and rules 5 and 10 were made precise about timing after another.
+The normative text is the Specification of ERC-8520, which restates these rules as ten numbered rules. Below are the rules as published in the discussion thread, numbered as there: rules 10 to 12 come from its third post, rule 13 from a later reply, and rules 5 and 10 were made precise about timing after another.
 
 1. **Locked until the burn.** While the token exists, the container does not execute, approve or validate anything that moves its assets out; after the burn, only the address returned by `burnedBy` can move them. The rule cannot be changed later, and on any other chain the container validates nothing.
 2. **ERC-6551 accounts:** before the burn, `isValidSigner` and `isValidSignature` never return their magic values; after the burn, they do only for the burner.
@@ -165,6 +165,7 @@ A custom container costs a contract creation per token. The check on transfers a
 ## Status
 
 Draft ERC-8520. The normative text is the Specification of ERC-8520. The interface may change while the proposal is a draft, and this repository will follow it.
+
 ## License
 
 [CC0-1.0](LICENSE). Author: Antonio Ferraioli.
